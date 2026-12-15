@@ -1,0 +1,13 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(config\.php|install\.sql|README\.md)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_value upload_max_filesize 8M
+  php_value post_max_size 10M
+</IfModule>
+<IfModule mod_php7.c>
+  php_value upload_max_filesize 8M
+  php_value post_max_size 10M
+</IfModule>
